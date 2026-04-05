@@ -1,0 +1,5 @@
+*
+!*.md
+!*.txt
+!.gitignore
+!.gitattributes
